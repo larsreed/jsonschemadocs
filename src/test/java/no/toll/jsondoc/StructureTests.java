@@ -1,6 +1,6 @@
 package no.toll.jsondoc;
 
-import org.junit.Ignore;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -668,7 +668,7 @@ class StructureTests {
         assertTrue(vals.contains("href=\"#$defs__foobar\""), "contains hyperlink");
     }
 
-    @Test @Ignore
+    @Test @Disabled
     void embedding_correctColumns() {
         final var data = """
                 {
